@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Happy Birthday, Sadhana 🤍</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2716%27 fill=%27%23D7E8D2%27/%3E%3Cpath d=%27M16 24c-6-4-8-8-6-12 3-3 6-1 6 2 0-3 3-5 6-2 2 4 0 8-6 12z%27 fill=%27%23304A38%27/%3E%3C/svg%3E">
+  <meta name="description" content="A birthday written in memories — for Sadhana.">
+  <meta name="theme-color" content="#EAF4E9">
+  <script>
+    document.documentElement.classList.add('js');
+    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('rm');
+  </script>
+  <noscript><style>.loader{display:none!important}.reveal,.reveal-hero,.lp,.miss__lead,.miss__big,.letter__greet,.letter__note{opacity:1!important}</style></noscript>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="src/css/style.css">
+  <link rel="stylesheet" href="src/css/animations.css">
+  <link rel="stylesheet" href="src/css/responsive.css">
+</head>
+<body>
+
+<!-- ============ SVG sprite: botanical shapes ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="leaf" viewBox="0 0 24 34">
+      <path d="M12 1C21 9 21 22 12 33C3 22 3 9 12 1Z" fill="currentColor"/>
+      <path d="M12 6V30" stroke="#fff" stroke-opacity=".45" stroke-width=".8" fill="none"/>
+    </symbol>
+    <symbol id="petal" viewBox="0 0 20 28">
+      <path d="M10 1C18 7 19 19 10 27C1 19 2 7 10 1Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="branch" viewBox="0 0 200 420">
+      <path d="M104 420C92 320 122 210 98 16" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <g fill="currentColor">
+        <use href="#leaf" x="0" y="0" width="46" height="64" transform="translate(110 330) rotate(55)"/>
+        <use href="#leaf" width="50" height="70" transform="translate(88 290) rotate(-60) translate(-50 -70)"/>
+        <use href="#leaf" width="44" height="62" transform="translate(112 235) rotate(58)"/>
+        <use href="#leaf" width="48" height="66" transform="translate(98 195) rotate(-58) translate(-48 -66)"/>
+        <use href="#leaf" width="40" height="56" transform="translate(108 140) rotate(55)"/>
+        <use href="#leaf" width="42" height="58" transform="translate(96 100) rotate(-55) translate(-42 -58)"/>
+        <use href="#leaf" width="34" height="48" transform="translate(100 46) rotate(30)"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ============ LOADER ============ -->
+<div class="loader" id="loader" role="status" aria-live="polite">
+  <svg class="loader__leaf loader__leaf--l" aria-hidden="true"><use href="#branch"/></svg>
+  <svg class="loader__leaf loader__leaf--r" aria-hidden="true"><use href="#branch"/></svg>
+  <div class="loader__inner">
+    <p class="loader__hand">for</p>
+    <h1 class="loader__name">Sadhana <span aria-hidden="true">🤍</span></h1>
+    <p class="loader__sub">a birthday written in memories</p>
+  </div>
+</div>
+
+<!-- ============ TOP BAR / MENU ============ -->
+<header class="topbar">
+  <button class="menu-btn glass" id="menuBtn" aria-expanded="false" aria-controls="menu">
+    <span class="menu-btn__bars" aria-hidden="true"><i></i><i></i></span>
+    <span class="menu-btn__label">Menu</span>
+  </button>
+</header>
+
+<nav class="menu" id="menu" aria-label="Sections" hidden>
+  <ol class="menu__list">
+    <li><a href="#top"><span>01</span> Birthday opening</a></li>
+    <li><a href="#met"><span>02</span> And then, we met</a></li>
+    <li><a href="#world"><span>03</span> Our little world</a></li>
+    <li><a href="#universe"><span>04</span> Her little universe</a></li>
+    <li><a href="#memories"><span>05</span> The little memories</a></li>
+    <li><a href="#miss"><span>06</span> It's the little things I miss</a></li>
+    <li><a href="#letter"><span>07</span> An unsent letter</a></li>
+    <li><a href="#poem"><span>08</span> A poem I wrote for you</a></li>
+    <li><a href="#birthday"><span>09</span> Happy birthday, Sadhana</a></li>
+  </ol>
+</nav>
+
+<!-- ============ MUSIC ============ -->
+<div class="music glass" id="music" role="group" aria-label="Background music">
+  <button class="music__btn" id="musicPlay" aria-pressed="false" aria-label="Play music">
+    <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+    <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z" fill="currentColor"/></svg>
+  </button>
+  <button class="music__btn" id="musicMute" aria-pressed="false" aria-label="Mute music">
+    <svg class="ic-vol" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9zM16 8.5a5 5 0 010 7M18.5 6a8.5 8.5 0 010 12" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    <svg class="ic-mute" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 9l5 6M21 9l-5 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+  </button>
+  <span class="music__tip" id="musicTip" role="status" aria-live="polite"></span>
+</div>
+
+<!-- ambient floating petals / leaves / butterflies (decorative) -->
+<div class="ambient" id="ambient" aria-hidden="true"></div>
+
+<main id="top">
+
+<!-- ================================================================
+     01 · BIRTHDAY OPENING
+     ================================================================ -->
+<section class="sec hero" id="opening" aria-labelledby="heroTitle">
+  <div class="hero__bg" data-depth="-0.35"></div>
+  <svg class="botan botan--hero-l" data-depth="-0.6" aria-hidden="true"><use href="#branch"/></svg>
+  <svg class="botan botan--hero-r" data-depth="-0.45" aria-hidden="true"><use href="#branch"/></svg>
+  <svg class="botan botan--hero-l2" data-depth="0.5" aria-hidden="true"><use href="#branch"/></svg>
+
+  <div class="hero__grid wrap">
+    <div class="hero__text" data-depth="0.15">
+      <p class="hero__line1 hand reveal-hero">Some memories never really fade...</p>
+      <h2 class="hero__title reveal-hero" id="heroTitle">Happy Birthday,<br><em>Sadhana</em> <span class="emoji">🤍</span></h2>
+      <button class="btn reveal-hero" id="heroBtn" type="button">There's something I want you to see...</button>
+    </div>
+    <figure class="hero__photo reveal-hero" data-depth="0.4">
+      <div class="arch" id="heroPhoto"></div>
+      <span class="hero__ring" aria-hidden="true"></span>
+    </figure>
+  </div>
+  <a class="scroll-cue reveal-hero" href="#met" aria-label="Scroll to the next section"><span></span></a>
+</section>
+
+<!-- ================================================================
+     02 · AND THEN, WE MET
+     ================================================================ -->
+<section class="sec met bg2" id="met" aria-labelledby="metTitle">
+  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50C220 100 460 0 720 44S1210 92 1440 34V90H0Z"/></svg>
+  <svg class="botan botan--met" data-depth="-0.5" aria-hidden="true"><use href="#branch"/></svg>
+  <div class="wrap met__grid">
+    <div class="met__photo reveal" data-depth="0.25">
+      <div id="metPhoto"></div>
+    </div>
+    <div class="met__text">
+      <p class="eyebrow reveal">02 — the beginning</p>
+      <h2 class="title reveal" id="metTitle">And Then,<br>We <em>Met...</em></h2>
+      <p class="lead reveal">I first saw Sadhana through Instagram, through a mutual friend.</p>
+      <p class="reveal">But our actual meeting happened during the <strong>Smart India Hackathon</strong> team preparation.</p>
+      <p class="reveal">I still remember what she was wearing that day.</p>
+      <ul class="notes reveal" aria-label="What she was wearing that day">
+        <li class="note"><span class="hand">a maroon top</span></li>
+        <li class="note"><span class="hand">a black shawl</span></li>
+        <li class="note"><span class="hand">her hair in a ponytail</span></li>
+      </ul>
+      <p class="reveal">That was the occasion when we became friends.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     03 · OUR LITTLE WORLD
+     ================================================================ -->
+<section class="sec world" id="world" aria-labelledby="worldTitle">
+  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40C260 -10 520 90 760 44S1200 10 1440 52V90H0Z"/></svg>
+  <svg class="botan botan--world-r" data-depth="-0.55" aria-hidden="true"><use href="#branch"/></svg>
+  <div class="wrap">
+    <header class="sec__head">
+      <p class="eyebrow reveal">03 — the scrapbook</p>
+      <h2 class="title reveal" id="worldTitle">Our Little <em>World</em></h2>
+      <p class="sub reveal">A few frames from a world that was only ours.</p>
+    </header>
+    <div class="rows" id="worldRows"></div>
+  </div>
+</section>
+
+<!-- ================================================================
+     04 · HER LITTLE UNIVERSE
+     ================================================================ -->
+<section class="sec universe bg2" id="universe" aria-labelledby="uniTitle">
+  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 46C240 -6 500 92 740 40S1220 6 1440 46V90H0Z"/></svg>
+  <svg class="botan botan--uni-l" data-depth="-0.5" aria-hidden="true"><use href="#branch"/></svg>
+  <div class="wrap">
+    <header class="sec__head">
+      <p class="eyebrow reveal">04 — just her</p>
+      <h2 class="title reveal" id="uniTitle">Her Little <em>Universe</em></h2>
+      <p class="sub reveal">Every frame, a different kind of lovely.</p>
+    </header>
+    <div class="rows" id="universeRows"></div>
+  </div>
+</section>
+
+<!-- ================================================================
+     05 · THE LITTLE MEMORIES
+     ================================================================ -->
+<section class="sec memories" id="memories" aria-labelledby="memTitle">
+  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 52C220 0 500 96 740 46S1200 4 1440 50V90H0Z"/></svg>
+  <div class="wrap">
+    <header class="sec__head">
+      <p class="eyebrow reveal">05 — tap a card</p>
+      <h2 class="title reveal" id="memTitle">The Little <em>Memories</em></h2>
+      <p class="sub reveal">Eight small things I keep close. Tap each one to turn it over.</p>
+    </header>
+
+    <ul class="flips" id="flips"></ul>
+
+    <div class="chats">
+      <p class="hand chats__label reveal">and a few of our little texts…</p>
+      <div class="rows rows--chats" id="chatRows"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     06 · IT'S THE LITTLE THINGS I MISS
+     ================================================================ -->
+<section class="sec miss" id="miss" aria-labelledby="missTitle">
+  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 44C260 98 520 -4 760 46S1200 90 1440 38V90H0Z"/></svg>
+  <svg class="botan botan--miss-l" data-depth="-0.7" aria-hidden="true"><use href="#branch"/></svg>
+  <svg class="botan botan--miss-r" data-depth="-0.4" aria-hidden="true"><use href="#branch"/></svg>
+
+  <header class="miss__head wrap">
+    <p class="eyebrow reveal">06 — in the quiet</p>
+    <h2 class="title title--xl reveal" id="missTitle">It's the Little Things<br>I <em>Miss...</em></h2>
+  </header>
+
+  <ol class="miss__list" id="missList">
+    <li class="miss__item"><span class="miss__num" data-depth="-0.3" aria-hidden="true">01</span><p class="hand miss__lead">I miss</p><p class="miss__big">Your presence.</p></li>
+    <li class="miss__item"><span class="miss__num" data-depth="-0.3" aria-hidden="true">02</span><p class="hand miss__lead">I miss</p><p class="miss__big">Your caring conversations.</p></li>
+    <li class="miss__item"><span class="miss__num" data-depth="-0.3" aria-hidden="true">03</span><p class="hand miss__lead">I miss</p><p class="miss__big">Your little jealousy, whenever I talked to other girls.</p></li>
+    <li class="miss__item"><span class="miss__num" data-depth="-0.3" aria-hidden="true">04</span><p class="hand miss__lead">I miss</p><p class="miss__big">Your little complaints.</p></li>
+    <li class="miss__item"><span class="miss__num" data-depth="-0.3" aria-hidden="true">05</span><p class="hand miss__lead">I miss</p><p class="miss__big">Our tiny fights.</p></li>
+    <li class="miss__item"><span class="miss__num" data-depth="-0.3" aria-hidden="true">06</span><p class="hand miss__lead">I miss</p><p class="miss__big">Convincing each other.</p></li>
+    <li class="miss__item"><span class="miss__num" data-depth="-0.3" aria-hidden="true">07</span><p class="hand miss__lead">I miss</p><p class="miss__big">Our video calls.</p></li>
+    <li class="miss__item"><span class="miss__num" data-depth="-0.3" aria-hidden="true">08</span><p class="hand miss__lead">I miss</p><p class="miss__big">Your love.</p></li>
+    <li class="miss__item"><span class="miss__num" data-depth="-0.3" aria-hidden="true">09</span><p class="hand miss__lead">and all of</p><p class="miss__big">The little everyday moments we shared.</p></li>
+  </ol>
+</section>
+
+<!-- ================================================================
+     07 · AN UNSENT LETTER
+     ================================================================ -->
+<section class="sec letter bg2" id="letter" aria-labelledby="letterTitle">
+  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 48C240 -4 500 94 740 44S1220 8 1440 48V90H0Z"/></svg>
+  <svg class="botan botan--letter-l" data-depth="-0.5" aria-hidden="true"><use href="#branch"/></svg>
+  <div class="wrap wrap--narrow">
+    <header class="sec__head">
+      <p class="eyebrow reveal">07 — in my own words</p>
+      <h2 class="title reveal" id="letterTitle">An Unsent <em>Letter</em></h2>
+      <p class="sub reveal">Not a question. Not a demand. Just words I wanted you to have.</p>
+    </header>
+
+    <div class="letter-stage" id="letterStage">
+      <button class="envelope" id="envelope" type="button" aria-expanded="false" aria-controls="paper">
+        <span class="envelope__back"></span>
+        <span class="envelope__peek" aria-hidden="true"></span>
+        <span class="envelope__front"></span>
+        <span class="envelope__flap"></span>
+        <span class="envelope__seal" aria-hidden="true">🤍</span>
+        <span class="envelope__to hand">For Sadhana</span>
+        <span class="envelope__hint">Tap to open</span>
+      </button>
+
+      <article class="paper" id="paper" aria-label="Letter for Sadhana">
+        <div class="paper__inner">
+          <svg class="paper__leaf paper__leaf--a" aria-hidden="true"><use href="#leaf"/></svg>
+          <svg class="paper__leaf paper__leaf--b" aria-hidden="true"><use href="#leaf"/></svg>
+
+          <p class="letter__greet hand">Hey Sadhana 🤍</p>
+          <p class="lp">Epdi iruka pah.</p>
+          <p class="lp">Unna romba miss pandren pah.</p>
+          <p class="lp">Innniku unnoda birthday, unaku nyabagam iruka inniku tha nee unnoda decision ha solla poren nu sonna. But munnadiye atha poiduchi.</p>
+          <p class="lp">Nee enaku rombave special ana oru person pah, entha alavukuna.... vera yaarume enaku venam nu irukura alavuku 🥰.</p>
+          <p class="lp">Nee en life la vanthu, enaku nee than love na enna, epdi feel agum nu puriya vacha. Aana atha konja naal kulla eduthutu poita 😔.</p>
+          <p class="lp">Unna romba miss pandren pah, enaku theriyum naa intha mathiri unta pesina nee poiduven nu sonna nu....</p>
+          <p class="lp">But, etho one last time solanum nu thonuchi pah.</p>
+          <p class="lp">Unna enaku romba pudikum Sadhana.... 🤗</p>
+          <p class="lp">Nee enaku iruka ore oru special person mattum illa... ennoda one and only favorite person...</p>
+          <p class="lp">Manasu vittu solren.... nee enaku venum pah. Enna vittu pogatha. Unna eppovum vida maten ... entha situation layume. Unakaga naa iruken, eppome.</p>
+          <p class="lp">Solla pona unna thavara vera yaarum enaku vena... 🥲</p>
+          <p class="lp">Thirumbavum un kooda oru travel, un kaiya pudichitu .... oru temple date 😊😅</p>
+          <p class="lp">Chinna chinna sanda pottutu ... irukanum nu aasai ya iruku pah..</p>
+          <p class="lp">Nee namba mata en dream la kooda eppovum nee mattum than vara pah. 🥲</p>
+          <p class="lp">Sari pothum pah... romba polamburen !!!!!!</p>
+          <p class="lp">Mudichikuren... 😅</p>
+          <p class="lp lp--hand hand">Ennoda ore oru favorite person neethan Sadhana !!!</p>
+          <p class="lp">Itha kettu nee poiduva nu enaku theriyum. But manasa thethikitu oru time solren,</p>
+          <p class="lp letter__end hand">I LOVE YOU SADHANA! 🥰</p>
+
+          <p class="letter__note">— said once, from the heart. You don't have to answer. 🤍</p>
+          <button class="btn btn--ghost" id="foldBtn" type="button">Fold the letter back</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     08 · A POEM I WROTE FOR YOU
+     ================================================================ -->
+<section class="poem" id="poem" aria-labelledby="poemTitle">
+  <div class="poem__track" id="poemTrack">
+    <div class="poem__sticky" id="poemSticky">
+      <div class="stars" id="stars" aria-hidden="true"></div>
+      <svg class="botan botan--poem-l" aria-hidden="true"><use href="#branch"/></svg>
+      <svg class="botan botan--poem-r" aria-hidden="true"><use href="#branch"/></svg>
+
+      <p class="poem__eyebrow eyebrow eyebrow--light" id="poemTitle">08 — a poem I wrote for you</p>
+
+      <div class="poem__intro hand" id="poemIntro">
+        <p>Nee enta oru time paatu paada sollitu, unakaga oru kavithai solla sonna la.</p>
+        <p>Enaku Tamil-a vida English la pah nalla write panna varum...</p>
+        <p>Unakaga one month ha think panni oru poem write panniruken...</p>
+        <p>Paaru 😁</p>
+      </div>
+
+      <blockquote class="poem__verse" id="poemVerse">
+        <p class="pl">Though stars may fade and kingdoms fall apart,</p>
+        <p class="pl">Thy name shall dwell within my restless heart.</p>
+        <p class="pl">For thou wert once the dream my soul held dear,</p>
+        <p class="pl">And even in thy absence, I feel thee near.</p>
+        <p class="pl">I loved thee not for time, but for eternity's art.</p>
+      </blockquote>
+      <p class="poem__sign hand" id="poemSign">— for you, Sadhana 🤍</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     09 · HAPPY BIRTHDAY
+     ================================================================ -->
+<section class="sec birthday bg2" id="birthday" aria-labelledby="bdayTitle">
+  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 42C240 96 500 -2 740 46S1220 86 1440 40V90H0Z"/></svg>
+  <svg class="botan botan--bd-l" data-depth="-0.5" aria-hidden="true"><use href="#branch"/></svg>
+  <svg class="botan botan--bd-r" data-depth="-0.35" aria-hidden="true"><use href="#branch"/></svg>
+  <div class="bloom" id="bloom" aria-hidden="true"></div>
+
+  <div class="wrap birthday__grid">
+    <figure class="birthday__photo reveal" data-depth="0.25">
+      <div class="arch arch--sm" id="finalPhoto"></div>
+      <span class="hero__ring hero__ring--gold" aria-hidden="true"></span>
+    </figure>
+    <div class="birthday__text">
+      <h2 class="bday-title reveal" id="bdayTitle">Happy Birthday,<br><em>Sadhana</em> 🤍</h2>
+      <div class="bday-msg">
+        <p class="reveal">To someone who became a beautiful part of my story.</p>
+        <p class="reveal">May your days be filled with happiness, peace, laughter and everything your heart wishes for.</p>
+        <p class="reveal">No matter where life takes us, I will always be grateful for the memories.</p>
+        <p class="reveal">Stay happy. Stay blessed.</p>
+        <p class="bday-sign hand reveal">With love,<br>Your favourite person. 🤍</p>
+      </div>
+      <button class="btn btn--ghost reveal" id="toTop" type="button">Back to the beginning</button>
+    </div>
+  </div>
+  <footer class="foot">made with love, for Sadhana · 21 December</footer>
+</section>
+
+</main>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+  <button class="lb__close" id="lbClose" aria-label="Close photo">&times;</button>
+  <button class="lb__nav lb__prev" id="lbPrev" aria-label="Previous photo">&#8249;</button>
+  <figure class="lb__fig">
+    <img id="lbImg" alt="">
+    <figcaption><span class="hand" id="lbCap"></span><small id="lbCount"></small></figcaption>
+  </figure>
+  <button class="lb__nav lb__next" id="lbNext" aria-label="Next photo">&#8250;</button>
+</div>
+
+<script src="public/vendor/gsap.min.js"></script>
+<script src="public/vendor/ScrollTrigger.min.js"></script>
+<script src="src/js/config.js"></script>
+<script src="src/data/photo-manifest.js"></script>
+<script src="src/js/gallery.js"></script>
+<script src="src/js/audio.js"></script>
+<script src="src/js/interactions.js"></script>
+<script src="src/js/animations.js"></script>
+<script src="src/js/main.js"></script>
+</body>
+</html>

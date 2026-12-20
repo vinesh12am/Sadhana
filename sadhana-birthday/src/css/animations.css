@@ -1,0 +1,68 @@
+/* ============================================================
+   Animation states & keyframes
+   (GSAP drives scroll motion; CSS handles ambient loops.)
+   Everything is visible by default; hidden states only apply
+   when JS is running and reduced-motion is NOT requested.
+   ============================================================ */
+
+/* ---- initial hidden states (JS + motion allowed) ---- */
+.js:not(.rm) .reveal,
+.js:not(.rm) .reveal-hero { opacity: 0; }
+.js:not(.rm) .lp,
+.js:not(.rm) .letter__greet,
+.js:not(.rm) .letter__note,
+.js:not(.rm) #foldBtn { opacity: 0; }
+.js:not(.rm) .paper { height: 0; overflow: hidden; opacity: 0; visibility: hidden; }
+.js:not(.rm) .miss__lead,
+.js:not(.rm) .miss__big { opacity: 0; }
+
+/* poem: tall scroll track with a sticky stage */
+.js:not(.rm) .poem__track { height: 620vh; }
+.js:not(.rm) .poem__sticky { position: sticky; top: 0; height: 100svh; min-height: 0; padding: 0 24px; }
+.js:not(.rm) .poem__intro p,
+.js:not(.rm) .pl { opacity: 0; }
+.js:not(.rm) .poem__sign { opacity: 0; }
+
+/* ---- ambient float loops ---- */
+@keyframes fall {
+  0%   { transform: translate3d(0, -12vh, 0) rotate(0deg); }
+  100% { transform: translate3d(var(--dx, 60px), 116vh, 0) rotate(var(--rot, 300deg)); }
+}
+@keyframes sway {
+  0%, 100% { margin-left: 0; }
+  50%      { margin-left: var(--sway, 30px); }
+}
+.amb { animation: fall var(--dur, 28s) linear var(--delay, 0s) infinite; }
+.amb svg { animation: sway var(--swayDur, 6s) ease-in-out infinite; }
+
+@keyframes flap { 0%, 100% { transform: scaleX(1); } 50% { transform: scaleX(.28); } }
+.butterfly .wing { transform-box: fill-box; transform-origin: center; animation: flap .55s ease-in-out infinite; }
+
+@keyframes twinkle { 0%, 100% { opacity: .15; transform: scale(.7); } 50% { opacity: 1; transform: scale(1.4); } }
+.star { animation: twinkle var(--tw, 4s) ease-in-out var(--twd, 0s) infinite; }
+.poem.is-final .star { animation-duration: 2.4s; }
+
+@keyframes ringTurn { to { transform: rotate(360deg); } }
+@keyframes breathe { 0%, 100% { transform: scale(1); opacity: .8; } 50% { transform: scale(1.03); opacity: 1; } }
+.hero__ring { animation: breathe 7s ease-in-out infinite; }
+
+@keyframes cue { 0% { transform: translateY(0); opacity: 1; } 80% { transform: translateY(14px); opacity: 0; } 100% { opacity: 0; } }
+.scroll-cue span { animation: cue 2s ease-in-out infinite; }
+
+@keyframes hint { 0%, 100% { opacity: .5; } 50% { opacity: 1; } }
+.envelope__hint { animation: hint 2.6s ease-in-out infinite; }
+
+/* falling petals in the final section */
+@keyframes bloomFall {
+  0%   { transform: translate3d(0, -10%, 0) rotate(0); opacity: 0; }
+  10%  { opacity: .85; }
+  100% { transform: translate3d(var(--dx, 40px), 110vh, 0) rotate(var(--rot, 240deg)); opacity: 0; }
+}
+.bloom .bp { position: absolute; top: 0; animation: bloomFall var(--dur, 16s) ease-in infinite var(--delay, 0s); }
+
+/* ---- reduced motion ---- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .amb, .amb svg, .butterfly .wing, .star, .hero__ring, .scroll-cue span, .envelope__hint, .bloom .bp { animation: none !important; }
+  .card, .card__frame img, .flip__inner, .btn { transition: none !important; }
+}
